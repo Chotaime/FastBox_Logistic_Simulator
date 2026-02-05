@@ -1,0 +1,68 @@
+{
+  "agents": {
+    "AgentA": [
+      0,
+      0
+    ],
+    "AgentB": [
+      10,
+      0
+    ]
+  },
+  "warehouses": {
+    "W1": [
+      2,
+      1
+    ],
+    "W2": [
+      12,
+      1
+    ],
+    "W3": [
+      6,
+      6
+    ]
+  },
+  "packages": [
+    {
+      "id": "p1",
+      "warehouse": "W1",
+      "destination": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p2",
+      "warehouse": "W1",
+      "destination": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "warehouse": "W2",
+      "destination": [
+        13,
+        2
+      ]
+    },
+    {
+      "id": "p4",
+      "warehouse": "W3",
+      "destination": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "p5",
+      "warehouse": "W3",
+      "destination": [
+        5,
+        8
+      ]
+    }
+  ]
+}

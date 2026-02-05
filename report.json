@@ -1,0 +1,23 @@
+{
+  "AgentA": {
+    "packages_delivered": 2,
+    "total_distance": 6.81,
+    "efficiency": 3.4,
+    "total_delay_seconds": 104.26
+  },
+  "AgentB": {
+    "packages_delivered": 1,
+    "total_distance": 3.65,
+    "efficiency": 3.65,
+    "total_delay_seconds": 0.0
+  },
+  "DynamicAgent_202602": {
+    "packages_delivered": 2,
+    "total_distance": 4.8,
+    "efficiency": 2.4,
+    "total_delay_seconds": 143.92
+  },
+  "best_agent": "DynamicAgent_202602",
+  "run_id": "20260205T134448Z_3ec0c1",
+  "timestamp_utc": "2026-02-05T13:44:48.200336Z"
+}

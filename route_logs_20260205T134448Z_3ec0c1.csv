@@ -1,0 +1,9 @@
+run_id,agent,event_index,action,package_id,warehouse,to_x,to_y,travelled,delay_seconds
+20260205T134448Z_3ec0c1,AgentA,0,goto_warehouse,,W1,2,1,2.236068,
+20260205T134448Z_3ec0c1,AgentA,1,deliver,p1,,3,4,3.162278,0.0
+20260205T134448Z_3ec0c1,AgentA,2,deliver,p2,,4,5,1.414214,104.26
+20260205T134448Z_3ec0c1,AgentB,0,goto_warehouse,,W2,12,1,2.236068,
+20260205T134448Z_3ec0c1,AgentB,1,deliver,p3,,13,2,1.414214,0.0
+20260205T134448Z_3ec0c1,DynamicAgent_202602,0,goto_warehouse,,W3,6,6,1.147473,
+20260205T134448Z_3ec0c1,DynamicAgent_202602,1,deliver,p4,,7,7,1.414214,0.0
+20260205T134448Z_3ec0c1,DynamicAgent_202602,2,deliver,p5,,5,8,2.236068,143.92

@@ -1,0 +1,4 @@
+run_id,agent,packages_delivered,total_distance,efficiency,total_delay_seconds
+20260205T134448Z_3ec0c1,AgentA,2,6.81,3.4,104.26
+20260205T134448Z_3ec0c1,AgentB,1,3.65,3.65,0.0
+20260205T134448Z_3ec0c1,DynamicAgent_202602,2,4.8,2.4,143.92
